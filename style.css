@@ -1,0 +1,26 @@
+body{
+    background-color: #222121;
+    color: white;
+}
+.navbar-nav{
+    margin-left: 850px;
+}
+img{
+    width: 100%;
+}
+p{
+    text-align: start;
+    font-size: 13px;
+    padding-top: 30px;
+}
+h1{
+    text-align: start;
+    padding-top: 60px;
+}
+.col{
+    padding-top: 80px;
+    padding-bottom: 40px;
+}
+h3{
+    text-align: start;
+}
